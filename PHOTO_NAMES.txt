@@ -1,0 +1,48 @@
+QUICK IMAGE REFERENCE - Copy these names for your photos
+========================================================
+
+TIMELINE IMAGES (Add to: public/images/)
+-----------------------------------------
+memory1.jpg  - First meal together (Dec 3, 2024)
+memory2.jpg  - First outing (Dec 12, 2024)
+memory3.jpg  - Expressing interest (Dec 31, 2024)
+memory4.jpg  - Pongal celebration
+memory5.jpg  - White rose (Feb 7, 2025)
+memory6.jpg  - Chocolate (Feb 10, 2025)
+memory7.jpg  - Journey from Gandhipuram (Feb 11, 2025)
+memory8.jpg  - THE PROPOSAL! (Feb 14, 2025) ⭐ SPECIAL
+memory9.jpg  - Amenity maggi sandwich (Feb 27, 2025)
+memory10.jpg - The Fear (Mar 1, 2025)
+memory11.jpg - First handshake & Holi (Mar 14, 2025) ⭐ SPECIAL
+memory12.jpg - Called me cute (Mar 17, 2025)
+memory13.jpg - First hand hold (Mar 24, 2025)
+memory14.jpg - Bangalore diary (Apr 16, 2025)
+memory15.jpg - "I like u" confession (Apr 18, 2025) ⭐ SPECIAL
+memory16.jpg - "I like u more" (Apr 25, 2025)
+memory17.jpg - Ravi's achievement (Apr 26, 2025)
+memory18.jpg - Hope for future (May 2, 2025)
+memory19.jpg - Realization of love (May 7, 2025)
+memory20.jpg - First hackathon (May 9, 2025)
+memory21.jpg - Butterfly moment (May 29, 2025) ⭐ SPECIAL
+memory22.jpg - Shared juice (Jun 5, 2025)
+memory23.jpg - Birthday - He accepted! (Jun 7, 2025) ⭐ SPECIAL
+memory24.jpg - First movie CJ7 (Aug 24, 2025)
+memory25.jpg - Ganesh Chaturthi (Aug 27, 2025)
+memory26.jpg - Thalaivan Thalaivi movie (Aug 30, 2025)
+
+GALLERY IMAGES (Add to: public/images/)
+----------------------------------------
+gallery1.jpg - Us together
+gallery2.jpg - Together Forever
+gallery3.jpg - Beautiful Moments
+gallery4.jpg - Sweet Memories
+gallery5.jpg - Love & Happiness
+gallery6.jpg - Our Journey
+
+TOTAL: 32 images (26 timeline + 6 gallery)
+
+⭐ SPECIAL images will have extra beautiful animations!
+
+NOTE: Just put all images in the public/images/ folder
+      Use exact names above (case-sensitive)
+      Supported formats: .jpg, .jpeg, .png
